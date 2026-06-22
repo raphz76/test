@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coach Bac — Révise le bac avec l'IA</title>
+    <meta
+      name="description"
+      content="Coach Bac : un tuteur IA qui aide les lycéens à réviser le baccalauréat. Cours, méthodologie, correction d'exercices et entraînement au Grand Oral."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">🎓</span>
+        <span class="brand-name">Coach Bac</span>
+      </div>
+      <p class="tagline">Ton tuteur IA pour réviser le baccalauréat</p>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <div class="field">
+          <label for="level">Niveau</label>
+          <select id="level">
+            <option value="Terminale">Terminale</option>
+            <option value="Première">Première</option>
+            <option value="Seconde">Seconde</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="subject">Matière</label>
+          <select id="subject">
+            <option value="">— Choisir —</option>
+            <option>Français</option>
+            <option>Philosophie</option>
+            <option>Histoire-Géographie</option>
+            <option>Mathématiques</option>
+            <option>Physique-Chimie</option>
+            <option>SVT</option>
+            <option>SES</option>
+            <option>Anglais</option>
+            <option>Espagnol</option>
+            <option>NSI</option>
+            <option>HGGSP</option>
+            <option>Grand Oral</option>
+          </select>
+        </div>
+
+        <div class="examples">
+          <p class="examples-title">Idées pour démarrer</p>
+          <button class="chip" data-prompt="Explique-moi la dialectique chez Hegel avec un exemple simple.">
+            Comprendre une notion
+          </button>
+          <button class="chip" data-prompt="Donne-moi la méthode pour réussir une dissertation de philosophie, étape par étape.">
+            Méthodo dissertation
+          </button>
+          <button class="chip" data-prompt="Corrige cet exercice de maths : résoudre x² - 5x + 6 = 0 et explique chaque étape.">
+            Corriger un exercice
+          </button>
+          <button class="chip" data-prompt="Fais-moi un quiz de 5 questions sur la Seconde Guerre mondiale.">
+            Quiz de révision
+          </button>
+          <button class="chip" data-prompt="Aide-moi à préparer mon Grand Oral : voici mon sujet, comment structurer mon plan ?">
+            Préparer le Grand Oral
+          </button>
+        </div>
+
+        <button id="new-chat" class="new-chat">＋ Nouvelle conversation</button>
+      </aside>
+
+      <section class="chat">
+        <div id="messages" class="messages">
+          <div class="welcome">
+            <h1>Bonjour 👋</h1>
+            <p>
+              Je suis <strong>Coach Bac</strong>. Pose-moi une question sur ton cours, demande-moi
+              une méthode, soumets un exercice à corriger ou lance un quiz de révision.
+            </p>
+            <p class="muted">Choisis ta matière et ton niveau à gauche pour des réponses adaptées.</p>
+          </div>
+        </div>
+
+        <form id="composer" class="composer">
+          <textarea
+            id="input"
+            rows="1"
+            placeholder="Pose ta question…  (Entrée pour envoyer, Maj+Entrée pour un saut de ligne)"
+          ></textarea>
+          <button type="submit" id="send" aria-label="Envoyer">➤</button>
+        </form>
+        <p class="disclaimer">
+          Coach Bac peut se tromper. Vérifie les informations importantes et utilise-le pour
+          apprendre, pas pour tricher.
+        </p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
